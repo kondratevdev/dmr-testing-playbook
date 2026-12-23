@@ -1863,7 +1863,7 @@ wheels = [
 
 [[package]]
 name = "schemathesis"
-version = "4.36.1"
+version = "4.36.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -1881,9 +1881,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "werkzeug" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/52/a4/476fbe77ba1a3269fc60886412c12eaad9e66a81b90905af880835966cc8/schemathesis-4.36.1.tar.gz", hash = "sha256:fffba623cf754cbf05be0b41803155a9044856675c1ed60164950bd47a088bc1", size = 4898389, upload-time = "2026-12-14T15:35:47.927Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/73/35/926ca03ce00374f9f3444c5854f741d0dc6f21c68fa43ece4b8ddaaf58bf/schemathesis-4.36.2.tar.gz", hash = "sha256:c357f58960ae2d5c30ff388e37f7fefd83857c9dce69c0750e3f55306c34c895", size = 4898493, upload-time = "2026-12-16T00:30:51.07Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2f/40/711d1c1c3c7782df7a7ee633280a45d30e5a9fef4c7fdd677af24c343fc2/schemathesis-4.36.1-py3-none-any.whl", hash = "sha256:a50dd5555a19ef936e69c3b91da7250c8e3ac92b516d7eb271ba963baf69e869", size = 1351710, upload-time = "2026-12-14T15:35:45.379Z" },
+    { url = "https://files.pythonhosted.org/packages/89/0a/9e993c3e270c0314ef00ddd0bbbc1314ce291b0156eb1c4508a457538a19/schemathesis-4.36.2-py3-none-any.whl", hash = "sha256:2416867775bb6eff0db809584643da146692f4c7e9d423aa61f02c100910fe09", size = 1351792, upload-time = "2026-12-16T00:30:48.707Z" },
 ]
 
 [[package]]
